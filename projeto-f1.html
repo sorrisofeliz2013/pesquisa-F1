@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Entre e fique por dentro das novidades da Fórmula 1.">
+	<title>Curiosidades da Fórmula 1</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header>
+		<h1>Curiosidades da Fórmula 1</h1>
+		<a href="https://www.formula1.com">Site oficial da Fórmula 1</a>
+	</header>
+
+	<main>
+		<section class="destaque">
+			<h2>Muitas novidades estão chegando na Fórmula 1.</h2>
+			<p>Que tal conhecer mais sobre o ambiente da Fórmula 1, com informações dos pilotos e suas equipes?</p>
+		</section>
+		<section>
+			<h2>Classificação da Temporada</h2>
+			<table>
+				<caption>Classificação do Campeonato</caption>
+				<thead>
+					<tr>
+						<th scope="col">Equipe</th>
+						<th scope="col">Piloto</th>
+						<th scope="col">Pontos</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td>Red Bull</td>
+						<td>Max Verstappen</td>
+						<td>460</td>
+					</tr>
+					<tr>
+						<td>McLaren</td>
+						<td>Lando Norris</td>
+						<td>350</td>
+					</tr>
+				</tbody>
+			</table>
+					</table>
+			<div class="pilotos">
+				<div class="piloto">
+					<h3>Max Verstappen</h3>
+					<p>Equipe: Red Bull</p>
+				</div>
+				<div class="piloto">
+					<h3>Lando Norris</h3>
+					<p>Equipe: McLaren</p>
+				</div>
+			</div>
+		</section>
+		</section>
+		<section class="pesquisa">
+			<h2>Participe da Pesquisa</h2>
+			<form method="get">
+				<label for="nome">Seu nome:</label>
+				<input type="text" id="nome" name="nome" required minlength="3">
+				<br>
+				<label for="numero">Número favorito:</label>
+				<input type="number" id="numero" name="numero" min="1" max="99">
+				<br>
+				<label for="equipe">Equipe favorita:</label>
+				<select id="equipe" name="equipe">
+					<option value="red-bull">Red Bull</option>
+					<option value="mclaren">McLaren</option>
+					<option value="ferrari">Ferrari</option>
+					<option value="williams">Williams</option>				
+					<option value="aston-martin">Aston Martin</option>
+					<option value="mercedes">Mercedes</option>
+				</select>
+				<br>
+				<label for="comentario">Por que você gosta dessa equipe?</label>
+				<br>
+				<textarea id="comentario" name="comentario" rows="4" cols="40"></textarea>
+				<br>
+				<button type="submit">Enviar</button>
+
+			</form>
+			<p id="resultado"></p>
+			<div id="placar"></div>
+			<button type="button" id="limpar-historico">Limpar histórico</button>
+			<ul id="historico"></ul>
+		</section>
+		<section>
+			<h2>Mídia da Fórmula 1</h2>
+
+			<p>Som do motor:</p>
+			<audio controls src="som-f1.mp3">
+				Seu navegador não suporta áudio.
+			</audio>
+
+			<p>Vídeo de demonstração:</p>
+			<video controls width="400" src="video-f1.mp4">
+				Seu navegador não suporta vídeo.
+			</video>
+			<p>Localização do circuito:</p>
+			<iframe
+				src="https://www.openstreetmap.org/export/embed.html?bbox=-46.708%2C-23.711%2C-46.686%2C-23.693&layer=mapnik&marker=-23.7012%2C-46.6972"
+				width="400"
+				height="300"
+				style="border: 0;"
+				loading="lazy"
+				title="Mapa do Autódromo José Carlos Pace">
+			</iframe>
+		
+		</section>
+	
+	</main>
+	<footer>
+		<p>&copy; 2026 Curiosidades da Fórmula 1. Página feita para estudar HTML.</p>
+	</footer>
+	<script src="script.js"></script>
+</body>
+</html>
