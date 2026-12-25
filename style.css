@@ -32,6 +32,14 @@ header a {
 header a:hover {
 	background-color: #b80500;
 }
+
+.nav-topo {
+	display: flex;
+	gap: 10px;
+	flex-wrap: wrap;
+	justify-content: center;
+}
+
 main {
 	max-width: 800px;
 	margin: 20px auto;
@@ -222,6 +230,7 @@ h2 {
 	color: #ffffff;
 	border-color: #e10600;
 }
+
 #placar {
 	background-color: #f9f9f9;
 	border: 1px solid #e0e0e0;
