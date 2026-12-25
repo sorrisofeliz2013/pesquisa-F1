@@ -10,7 +10,10 @@
 <body>
 	<header>
 		<h1>Curiosidades da Fórmula 1</h1>
-		<a href="https://www.formula1.com">Site oficial da Fórmula 1</a>
+		<nav class="nav-topo" aria-label="Outras páginas">
+			<a href="https://sorrisofeliz2013.github.io/classificacao-f1/">Classificação F1</a>
+			<a href="https://www.formula1.com">Site oficial da Fórmula 1</a>
+		</nav>
 	</header>
 
 	<main>
@@ -18,6 +21,7 @@
 			<h2>Muitas novidades estão chegando na Fórmula 1.</h2>
 			<p>Que tal conhecer mais sobre o ambiente da Fórmula 1, com informações dos pilotos e suas equipes?</p>
 		</section>
+
 		<section>
 			<h2>Classificação da Temporada</h2>
 			<table>
@@ -42,7 +46,6 @@
 					</tr>
 				</tbody>
 			</table>
-					</table>
 			<div class="pilotos">
 				<div class="piloto">
 					<h3>Max Verstappen</h3>
@@ -54,7 +57,7 @@
 				</div>
 			</div>
 		</section>
-		</section>
+
 		<section class="pesquisa">
 			<h2>Participe da Pesquisa</h2>
 			<form method="get">
@@ -69,7 +72,7 @@
 					<option value="red-bull">Red Bull</option>
 					<option value="mclaren">McLaren</option>
 					<option value="ferrari">Ferrari</option>
-					<option value="williams">Williams</option>				
+					<option value="williams">Williams</option>
 					<option value="aston-martin">Aston Martin</option>
 					<option value="mercedes">Mercedes</option>
 				</select>
@@ -79,13 +82,13 @@
 				<textarea id="comentario" name="comentario" rows="4" cols="40"></textarea>
 				<br>
 				<button type="submit">Enviar</button>
-
 			</form>
 			<p id="resultado"></p>
 			<div id="placar"></div>
 			<button type="button" id="limpar-historico">Limpar histórico</button>
 			<ul id="historico"></ul>
 		</section>
+
 		<section>
 			<h2>Mídia da Fórmula 1</h2>
 
@@ -98,6 +101,7 @@
 			<video controls width="400" src="video-f1.mp4">
 				Seu navegador não suporta vídeo.
 			</video>
+
 			<p>Localização do circuito:</p>
 			<iframe
 				src="https://www.openstreetmap.org/export/embed.html?bbox=-46.708%2C-23.711%2C-46.686%2C-23.693&layer=mapnik&marker=-23.7012%2C-46.6972"
@@ -107,10 +111,9 @@
 				loading="lazy"
 				title="Mapa do Autódromo José Carlos Pace">
 			</iframe>
-		
 		</section>
-	
 	</main>
+
 	<footer>
 		<p>&copy; 2026 Curiosidades da Fórmula 1. Página feita para estudar HTML.</p>
 	</footer>
